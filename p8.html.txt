@@ -1,0 +1,19 @@
+<html>
+<head>
+    <title>MY Image Gallery</title>
+    <link rel="stylesheet" href="p8.css">
+</head>
+
+<body>
+
+<h2>Image Gallery</h2>
+
+<div class="CD">
+    <img src="C:\Users\kajal\OneDrive\Desktop\bugatti.jpg">
+    <img src="C:\Users\kajal\OneDrive\Desktop\lambo.jpg">
+    <img src="C:\Users\kajal\OneDrive\Desktop\rolls royce.jpg">
+    <img src="C:\Users\kajal\OneDrive\Desktop\range rover.jpg">
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    text-align: center;
+     background: linear-gradient(to left, white, olive, black)
+}
+
+.CD {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.CD img {
+    height: 300px;
+    width: 300px;
+    transition: 0.5s;
+}
+
+.CD img:hover {
+    transform: scale(1.1);
+}
